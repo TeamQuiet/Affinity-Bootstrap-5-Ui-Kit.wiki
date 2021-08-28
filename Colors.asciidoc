@@ -1,8 +1,6 @@
-# Colors
+link:https://getbootstrap.com/docs/5.0/customize/color/[Bootstrap 5 Documentation]
 
-link:https://getbootstrap.com/docs/5.0/customize/color/[Documentation]
-
-## Theme Colors
+# Theme Colors
 
 The color palette is located under `/color-palettes` as `theme-colors.afpalette`.
 
@@ -64,7 +62,7 @@ The color palette is located under `/color-palettes` as `theme-colors.afpalette`
 
 |===
 
-## All Colors
+# All Colors
 
 .Bootstrap All Colors
 [cols="1,2,2",options="header",frame="topbot",grid=none]
